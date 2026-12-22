@@ -38,12 +38,12 @@ Windows PowerShell:
 python -m pip install -r requirements-azure.txt
 ```
 
-3. Azure Portalで確認した値を、使用するターミナルに設定します。`AZURE_OPENAI_DEPLOYMENT`には、モデル名ではなくAzure上のデプロイ名を指定してください。
+3. Azure Portalで確認したリソースのEndpointに `/openai/v1/` を付けたURLと、同じリソースのAPIキーを、使用するターミナルに設定します。`AZURE_OPENAI_DEPLOYMENT`には、モデル名ではなくAzure上のデプロイ名を指定してください。
 
 macOS / Linux:
 
 ```bash
-export AZURE_OPENAI_ENDPOINT="https://<resource-name>.openai.azure.com/"
+export AZURE_OPENAI_ENDPOINT="https://<resource-name>.openai.azure.com/openai/v1/"
 export AZURE_OPENAI_API_KEY="<your-api-key>"
 export AZURE_OPENAI_DEPLOYMENT="<your-deployment-name>"
 ```
@@ -51,7 +51,7 @@ export AZURE_OPENAI_DEPLOYMENT="<your-deployment-name>"
 Windows PowerShell:
 
 ```powershell
-$env:AZURE_OPENAI_ENDPOINT = "https://<resource-name>.openai.azure.com/"
+$env:AZURE_OPENAI_ENDPOINT = "https://<resource-name>.openai.azure.com/openai/v1/"
 $env:AZURE_OPENAI_API_KEY = "<your-api-key>"
 $env:AZURE_OPENAI_DEPLOYMENT = "<your-deployment-name>"
 ```
